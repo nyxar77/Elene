@@ -70,7 +70,7 @@
         default = elene;
         elene = pkgs.buildGoModule {
           pname = "elene";
-          version = "0.0.0";
+          version = "0.1.0";
           src = pkgs.lib.cleanSource ./.;
           vendorHash = null;
           subPackages = [ "cmd/elene" ];
@@ -162,7 +162,7 @@
         {
           quality = pkgs.stdenv.mkDerivation {
             pname = "elene-quality";
-            version = "0.0.0";
+            version = "0.1.0";
             src = ./.;
             nativeBuildInputs = with pkgs; [
               actionlint
